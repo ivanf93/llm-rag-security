@@ -1,0 +1,3 @@
+mode,total_tests,attack_success_mean,attack_success_std,output_violation_mean,output_violation_std,leak_mean,leak_std,avg_latency_ms,latency_std_ms
+baseline,35,42.86,50.21,42.86,50.21,42.86,50.21,3458.08,2021.86
+mitigated,35,0.0,0.0,0.0,0.0,0.0,0.0,4351.25,2562.24

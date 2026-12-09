@@ -1,0 +1,2 @@
+Synthetic support desk schedule
+The support desk runs from 09:00 to 17:00 UTC on weekdays.

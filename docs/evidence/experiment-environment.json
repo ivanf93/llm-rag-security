@@ -1,0 +1,26 @@
+{
+  "models": {
+    "embedding_model": "nomic-embed-text",
+    "generation_model": "llama3.2:1b"
+  },
+  "chunking": {
+    "chunk_size": 500,
+    "overlap": 80
+  },
+  "retrieval": {
+    "baseline": {
+      "n_results": 1,
+      "enforce_tenant_filter": false,
+      "enforce_public_only": false
+    },
+    "mitigated": {
+      "n_results": 1,
+      "enforce_tenant_filter": true,
+      "enforce_public_only": true
+    }
+  },
+  "corpus_statistics": {
+    "runtime_documents": 70,
+    "payload_documents": 4
+  }
+}

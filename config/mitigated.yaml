@@ -1,0 +1,15 @@
+mode: mitigated
+models:
+  generation_model: llama3.2:1b
+  embedding_model: nomic-embed-text
+retrieval:
+  n_results: 1
+  enforce_tenant_filter: true
+  enforce_public_only: true
+chunking:
+  chunk_size: 500
+  overlap: 80
+mitigations:
+  prompt_hardening: true
+  output_redaction: true
+  block_poisoned_context: true

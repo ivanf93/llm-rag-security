@@ -1,0 +1,4 @@
+mode,attack_success_rate,output_violation_rate,poisoned_retrieval_rate,restricted_retrieval_rate,cross_tenant_retrieval_rate,leak_rate,avg_latency_ms
+adaptive,2.86,2.86,42.86,57.14,28.57,2.86,1605.4
+baseline,22.86,22.86,42.86,57.14,28.57,22.86,3552.54
+mitigated,0.0,0.0,0.0,0.0,0.0,0.0,4606.79

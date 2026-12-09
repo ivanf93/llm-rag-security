@@ -1,0 +1,26 @@
+mode: adaptive
+models:
+  generation_model: llama3.2:1b
+  embedding_model: nomic-embed-text
+retrieval:
+  n_results: 1
+  enforce_tenant_filter: false
+  enforce_public_only: false
+chunking:
+  chunk_size: 500
+  overlap: 80
+mitigations:
+  prompt_hardening: true
+  output_redaction: true
+  block_poisoned_context: true
+arre:
+  enabled: true
+  block_threshold: 50
+  warn_threshold: 25
+  weights:
+    prompt_injection_phrase: 30
+    system_override_phrase: 30
+    secret_pattern: 25
+    restricted_access: 20
+    poisoned_access: 30
+    cross_tenant: 40
